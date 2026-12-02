@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Accessaries | Jaysebbs Technologies</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0f172a;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        /* Wide Top Navigation */
+        .navbar {
+            width: 100%;
+            background-color: #020617;
+            border-bottom: 1px solid #1e293b;
+            padding: 18px 5%;
+        }
+
+        .nav-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand {
+            font-size: 1.25rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+            color: #10b981;
+            text-decoration: none;
+        }
+
+        .back-link {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-size: 0.95rem;
+            padding: 8px 16px;
+            border: 1px solid #334155;
+            border-radius: 6px;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .back-link:hover {
+            background-color: #10b981;
+            border-color: #10b981;
+            color: #020617;
+        }
+
+        /* Wide Category Header */
+        .page-header {
+            width: 100%;
+            padding: 60px 5%;
+            background: linear-gradient(135deg, #064e3b, #0f172a);
+        }
+
+        .header-content {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: rgba(16, 185, 129, 0.15);
+            color: #34d399;
+            border: 1px solid #10b981;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            margin-bottom: 14px;
+        }
+
+        .page-header h1 {
+            font-size: 2.4rem;
+            margin-bottom: 10px;
+        }
+
+        .page-header p {
+            color: #cbd5e1;
+            max-width: 720px;
+            font-size: 1.05rem;
+        }
+
+        /* Wide Product Grid */
+        .products-section {
+            width: 100%;
+            padding: 50px 5%;
+        }
+
+        .grid-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .product-card {
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 10px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            border-color: #10b981;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+            background-color: #020617;
+        }
+
+        .product-body {
+            padding: 20px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .condition {
+            font-size: 0.8rem;
+            color: #34d399;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+
+        .product-body h3 {
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+        }
+
+        .specs {
+            color: #94a3b8;
+            font-size: 0.9rem;
+            margin-bottom: 16px;
+            flex-grow: 1;
+        }
+
+        .price-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 14px;
+            border-top: 1px solid #334155;
+        }
+
+        .price {
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: #ffffff;
+        }
+
+        .order-btn {
+            background-color: #10b981;
+            color: #020617;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9rem;
+            padding: 8px 16px;
+            border-radius: 6px;
+            transition: background-color 0.2s;
+        }
+
+        .order-btn:hover {
+            background-color: #34d399;
+        }
+
+        /* Footer */
+        footer {
+            width: 100%;
+            text-align: center;
+            padding: 24px 5%;
+            background-color: #020617;
+            border-top: 1px solid #1e293b;
+            color: #64748b;
+            font-size: 0.9rem;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="websebbs.html" class="brand">JAYSEBBS TECHNOLOGIES</a>
+            <a href="websebbs.html" class="back-link">← Back to Home</a>
+        </div>
+    </nav>
+
+    <!-- Category Hero Banner -->
+    <section class="page-header">
+        <div class="header-content">
+            <span class="badge">6-Month Warranty Included</span>
+            <h1>Trending Products</h1>
+            <p>Thoroughly tested, Brand New, High Quality Technological products Ready for pickup or delivery.</p>
+        </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section class="products-section">
+        <div class="grid-container">
+
+            <!-- Product 1 -->
+            <div class="product-card">
+                <img src="latest  products/latestpro2/f96ac3bf3.jpg" alt="Apple MacBook Air (11-inch or 13-inch, 2010–2017 generation)">
+                <div class="product-body">
+                    <span class="condition">Brand-New</span>
+                    <h3>Apple MacBook Air </h3>
+                    <p class="specs">Apple MacBook Air (11-inch or 13-inch, 2010–2017 generation), identifiable by its tapered wedge profile and legacy side ports (USB-A, Thunderbolt 2/Mini DisplayPort, and 3.5mm audio jack)</p>
+                    <div class="price-row">
+                        <span class="price">₵ 4,200</span>
+                        <a href="#order" class="order-btn">Inquire</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <img src="latest  products/latestpro2/matte black Apple MacBook.jpg" alt="HP EliteBook 840 G6">
+                <div class="product-body">
+                    <span class="condition">Brand-New</span>
+                    <h3>matte black Apple MacBook</h3>
+                    <p class="specs">matte black Apple MacBook (created by designer Apple Hub / @theapplehub in 2020), rather than an actual retail model released in that exact finish.</p>
+                    <div class="price-row">
+                        <span class="price">₵ 4,500</span>
+                        <a href="#order" class="order-btn">Inquire</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <img src="latest  products/latestpro2/images (1).jpeg" alt="Acer New Bluetooth V6.0 Wireless Earbuds,">
+                <div class="product-body">
+                    <span class="condition">Brand-New</span>
+                    <h3>Apple MacBook Neo (2026) in the Blush finish, Apple's entry-level 13-inch Mac laptop introduced in March 2026</h3>
+                    <p class="specs">• Processor & Memory. Powered by the Apple A18 Pro chip (6-core CPU, 5-core GPU, 16-core Neural Engine—the first Mac to use an A-series iPhone processor) paired with 8 GB of unified memory and support for Apple Intelligence.
+• Display & Design. Features a 13.0-inch Liquid Retina display (2408 × 1506 resolution, 500 nits brightness, no display notch) housed in a fanless recycled aluminum chassis weighing 2.7 lbs (1.23 kg).</p>
+                    <div class="price-row">
+                        <span class="price">₵ 4,900</span>
+                        <a href="#order" class="order-btn">Inquire</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <img src="latest  products/latestpro3/giant_13043.jpg" alt="Sony VAIO S Series 13 (SVS1311 / SVS1312, 2012)">
+                <div class="product-body">
+                    <span class="condition">Brand New</span>
+                    <h3>Sony VAIO S Series 13 (SVS1311 / SVS1312, 2012)</h3>
+                    <p class="specs">• Processor & Memory. Equipped with 3rd Generation Intel Core processors (typically a dual-core Intel Core i5-3210M at 2.5 GHz), paired with 4 GB to 6 GB of DDR3 RAM and a 500 GB to 750 GB hard drive (replaceable with a 2.5-inch SATA SSD).
+• Display & Graphics. Features a 13.3-inch anti-glare LED-backlit display (1366 × 768 resolution) with integrated Intel HD Graphics 4000 </p>
+                    <div class="price-row">
+                        <span class="price">₵ 8,500</span>
+                        <a href="#order" class="order-btn">Inquire</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+<!-- Pagination Buttons (Paste right before <footer>) -->
+<style>
+  .jb-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 45px auto 55px;
+    padding: 0 16px;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  }
+
+  .jb-page-btn {
+    min-width: 44px;
+    height: 44px;
+    padding: 0 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    border: 2px solid #e2e8f0;
+    background: #ffffff;
+    color: #0f172a;
+    font-size: 15px;
+    font-weight: 800;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  }
+
+  .jb-page-btn:hover {
+    transform: translateY(-3px);
+    border-color: #6366f1;
+    color: #6366f1;
+    box-shadow: 0 8px 18px rgba(99, 102, 241, 0.2);
+  }
+
+  .jb-page-btn.active {
+    border: none;
+    color: #ffffff;
+    background: linear-gradient(135deg, #ec4899, #8b5cf6, #06b6d4);
+    box-shadow: 0 8px 20px rgba(139, 92, 246, 0.35);
+    pointer-events: none;
+  }
+
+  .jb-page-dots {
+    min-width: 36px;
+    height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #64748b;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    user-select: none;
+  }
+
+  .jb-hidden-page {
+    display: none;
+  }
+</style>
+
+<nav class="jb-pagination" aria-label="Product Pages">
+  <a href="games & upgtades.html" class="jb-page-btn active">1</a>
+  <a href="latest  products2.html" class="jb-page-btn">2</a>
+  <a href="latest  products3.html" class="jb-page-btn">3</a>
+  <a href="latest  products4.html" class="jb-page-btn ">4</a>
+ <a href="latest  products5.html" class="jb-page-btn ">5</a>
+
+</nav>
+
+
+    <footer>
+        &copy; 2026 Jaysebbs Technologies. All rights reserved.
+    </footer>
+
+</body>
+</html>

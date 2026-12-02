@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jaysebbs Technologies</title>
+  <style>
+    :root {
+      --bg-dark: #070913;
+      --card-glass: rgba(20, 27, 45, 0.75);
+      --neon-cyan: #00F5D4;
+      --neon-blue: #3B82F6;
+      --neon-purple: #8B5CF6;
+      --text-white: #FFFFFF;
+      --text-silver: #CBD5E1;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      /* Subtle Tech Grid + Glowing Background Orbs */
+      background-image: 
+        radial-gradient(circle at 15% 20%, rgba(139, 92, 246, 0.22) 0%, transparent 40%),
+        radial-gradient(circle at 85% 30%, rgba(0, 245, 212, 0.18) 0%, transparent 40%),
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+      color: var(--text-white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* Frosted Glass Header */
+    header {
+      background: rgba(7, 9, 19, 0.8);
+      backdrop-filter: blur(12px);
+      padding: 1rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(0, 245, 212, 0.25);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 1.45rem;
+      font-weight: 900;
+      letter-spacing: 1.5px;
+      background: linear-gradient(90deg, var(--neon-cyan), var(--neon-blue), var(--neon-purple));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    nav a {
+      color: var(--text-silver);
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: all 0.25s;
+    }
+
+    nav a:hover {
+      color: var(--neon-cyan);
+      text-shadow: 0 0 10px rgba(0, 245, 212, 0.6);
+    }
+
+    .nav-login {
+      background: linear-gradient(135deg, var(--neon-blue), var(--neon-purple));
+      color: #fff !important;
+      padding: 0.45rem 1.1rem;
+      border-radius: 20px;
+      box-shadow: 0 0 15px rgba(139, 92, 246, 0.4);
+    }
+
+    /* Graphical Hero Banner */
+    .hero {
+      text-align: center;
+      padding: 6rem 1.5rem 5rem;
+      position: relative;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.35rem 1rem;
+      border-radius: 50px;
+      background: rgba(0, 245, 212, 0.1);
+      border: 1px solid rgba(0, 245, 212, 0.4);
+      color: var(--neon-cyan);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 1.25rem;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      margin-bottom: 1rem;
+      line-height: 1.2;
+      background: linear-gradient(to right, #FFFFFF 30%, var(--neon-cyan) 70%, var(--neon-purple) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      max-width: 660px;
+      margin: 0 auto 2.25rem;
+      color: var(--text-silver);
+      font-size: 1.15rem;
+    }
+
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      gap: 1.2rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-glow {
+      background: linear-gradient(135deg, var(--neon-cyan), var(--neon-blue));
+      color: #050811;
+      padding: 0.85rem 2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 800;
+      box-shadow: 0 0 25px rgba(0, 245, 212, 0.45);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .btn-glow:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 35px rgba(0, 245, 212, 0.75);
+    }
+
+    .btn-glass {
+      background: rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(8px);
+      color: #FFFFFF;
+      padding: 0.85rem 2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      border: 1px solid rgba(139, 92, 246, 0.6);
+      transition: all 0.2s;
+    }
+
+    .btn-glass:hover {
+      background: rgba(139, 92, 246, 0.2);
+      border-color: var(--neon-cyan);
+    }
+
+    /* Category Section */
+    .section {
+      padding: 3.5rem 5% 5rem;
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .section-header h2 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-header p {
+      color: var(--text-silver);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.75rem;
+    }
+
+    /* Graphical Glass Cards with Gradient Border Effect */
+    .card {
+      background: var(--card-glass);
+      backdrop-filter: blur(10px);
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+      transition: all 0.3s ease;
+      position: relative;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: var(--neon-cyan);
+      box-shadow: 0 12px 30px rgba(0, 245, 212, 0.25);
+    }
+
+    .card-img-wrap {
+      position: relative;
+      height: 200px;
+      overflow: hidden;
+    }
+
+    .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .card:hover img {
+      transform: scale(1.06);
+    }
+
+    /* Subtle gradient fade over bottom of images */
+    .card-img-wrap::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 50%;
+      background: linear-gradient(to top, rgba(20, 27, 45, 1), transparent);
+    }
+
+    .card-body {
+      padding: 1.25rem 1.5rem 1.5rem;
+    }
+
+    .card-body h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+      color: var(--neon-cyan);
+    }
+
+    .card-body p {
+      color: var(--text-silver);
+      font-size: 0.95rem;
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(to top, #04060C, rgba(15, 23, 42, 0.9));
+      border-top: 1px solid rgba(139, 92, 246, 0.3);
+      padding: 3.5rem 5% 1.5rem;
+    }
+
+    .footer-info {
+      max-width: 1200px;
+      margin: 0 auto 2rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+
+    .footer-info h3 {
+      background: linear-gradient(90deg, var(--neon-cyan), var(--neon-purple));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 0.75rem;
+      font-size: 1.25rem;
+    }
+
+    .footer-info p {
+      color: var(--text-silver);
+      margin-bottom: 0.4rem;
+    }
+
+    .copyright {
+      text-align: center;
+      color: #64748B;
+      font-size: 0.85rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding-top: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">JAYSEBBS TECHNOLOGIES</div>
+    <nav>
+      <a href="#categories">Categories</a>
+      <a href="#computers">Computers & Phones</a>
+      <a href="#why-us">Why Us</a>
+      <a href="#contact">Contact</a>
+
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="badge">Laptops • Smartphones • Gaming Rigs</div>
+    <h1>Your World Of New Technological Gadgets</h1>
+    <p>Quality brand-new and certified refurbished laptops, phones, custom desktops, and accessories backed by local warranty and expert support.</p>
+    <div class="btn-group">
+      <a href="#categories" class="btn-glow">Browse Computers & Phones</a>
+      <a href="#contact" class="btn-glass">Custom Requests</a>
+    </div>
+  </section>
+
+  <section class="section" id="categories">
+    <div class="section-header">
+      <h2>Shop by Category</h2>
+      <p>Find the right machine or mobile device tailored to your workload and budget.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <div class="card-img-wrap">
+          <img src="webimages/imgwumnjgn2x.webp" alt="New Products">
+        </div>
+        <div class="card-body">
+        
+          <h3>Latest Products</h3>
+          <p>High-performance rigs with dedicated graphics and cooling for smooth gaming and video editing.</p>
+           <a href="latest  products.html" ">Browse</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img-wrap">
+          <img src="webimages/maxresdefault.jpg" alt="Gaming Computers">
+        </div>
+        <div class="card-body">
+          <h3>Computers & Gaming Laptops</h3>
+          <p>High-Quality and affordable products</p>
+          <a href="Computers & Gaming Laptop.html" ">Browse</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img-wrap">
+          <img src="webimages/Apple AirPods Pro 3 Wireless Earbuds.jpg" alt="Accessories">
+        </div>
+        <div class="card-body">
+          <h3>Computer & Game Accessories</h3>
+          <p>High-Quality and affordable products</p>
+          <a href="accessories.html" ">Browse</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img-wrap">
+          <img src="webimages/product-business-laptops.avif" alt="Business and student laptops">
+        </div>
+        <div class="card-body">
+          <h3>Business & Student Laptops</h3>
+          <p>High-Quality and affordable products</p>
+          <a href="business-student.html" ">Browse</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img-wrap">
+          <img src="webimages/44.jpg" alt="Video Game Console">
+        </div>
+        <div class="card-body">
+          <h3>Game Console</h3>
+          <p>High-Quality and affordable products</p>
+          <a href="Game Console.html" ">Browse</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+ <footer>
+
+    <footer>
+            <h2>Visit Our Store</h2>
+        <p><strong>Location:</strong> Sege, Opposite Sege Presbyterian Church. Ada West, Greater Accra</p>
+        <p><strong>Hours:</strong> Mon – Sat: 8:00 AM – 7:00 PM</p>
+
+        &copy; 2026 Jaysebbs Technologies. All rights reserved.
+    </footer>
+
+</body>
+</html>
